@@ -109,6 +109,7 @@ Si hay algun problema al hacer este comando, puede ser porque no se hayan instal
 
 ```
 brew install jq
+brew install coreutils
 ```
 
 Este comando no deberia de dar problemas y esta dentro del script que ejecutaremos.
