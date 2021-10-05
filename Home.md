@@ -112,6 +112,12 @@ brew install jq
 brew install coreutils
 ```
 
+#### COREUTILS:
+
+```
+brew install coreutils
+```
+
 Este comando no deberia de dar problemas y esta dentro del script que ejecutaremos.
 
 #### Git:
